@@ -99,7 +99,7 @@ if __name__ == '__main__':
     )
 
     data_files = "data/keywords_data_train.jsonl"
-    dataset = load_dataset("json", data_files=data_files)
+    dataset = load_dataset("json", data_files=data_files,split="train")
     # 格式化数据为 Chatgpt 格式
     # dataset= dataset.select(range(10))
     dataset = dataset.map(
